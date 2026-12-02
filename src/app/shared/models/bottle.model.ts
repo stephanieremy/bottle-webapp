@@ -13,6 +13,5 @@ export interface Bottle {
   quantity: number;
   notes?: string;
   price?: number;
-  score?: number;
   creationDate?: Date;
 }

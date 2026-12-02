@@ -18,7 +18,6 @@ const demoBottle = {
   vintage: 2016,
   quantity: 6,
   price: 380,
-  score: 97,
 };
 
 export const Default: Story = {
@@ -28,16 +27,9 @@ export const Default: Story = {
   }),
 };
 
-export const SansScore: Story = {
-  render: () => ({
-    props: { bottle: { ...demoBottle, score: null } },
-    template: `<div style="max-width: 800px"><app-wine-hero-card [bottle]="bottle" /></div>`,
-  }),
-};
-
 export const Champagne: Story = {
   render: () => ({
-    props: { bottle: { ...demoBottle, name: 'Dom Pérignon', appellation: 'Champagne Brut', type: 'CHAMPAGNE', vintage: 2018, price: 220, score: 95 } },
+    props: { bottle: { ...demoBottle, name: 'Dom Pérignon', appellation: 'Champagne Brut', type: 'CHAMPAGNE', vintage: 2018, price: 220 } },
     template: `<div style="max-width: 800px"><app-wine-hero-card [bottle]="bottle" /></div>`,
   }),
 };
