@@ -12,7 +12,6 @@ const baseBottle: Bottle = {
   type: 'RED',
   quantity: 6,
   price: 450,
-  score: 96,
 };
 
 const meta: Meta<WineCardComponent> = {
