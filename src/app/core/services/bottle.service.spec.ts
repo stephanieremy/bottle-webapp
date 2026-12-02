@@ -13,7 +13,6 @@ const mockBottle: Bottle = {
   type: 'RED',
   quantity: 6,
   price: 250,
-  score: 98,
   notes: 'Exceptionnel',
   creationDate: new Date('2024-01-01'),
 };
@@ -107,12 +106,12 @@ describe('BottleService', () => {
   describe('update', () => {
     it('should update a bottle via PUT /bottle/:id', () => {
       const id = mockBottle.id;
-      const patch: Partial<Bottle> = { quantity: 3, score: 95 };
+      const patch: Partial<Bottle> = { quantity: 3, notes: 'Finale épicée.' };
       const updated = { ...mockBottle, ...patch };
 
       service.update(id, patch).subscribe((bottle) => {
         expect(bottle.quantity).toBe(3);
-        expect(bottle.score).toBe(95);
+        expect(bottle.notes).toBe('Finale épicée.');
       });
 
       const req = httpMock.expectOne(`/bottle/${id}`);
